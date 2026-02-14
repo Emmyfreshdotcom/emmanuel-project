@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Network Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>School Wireless Network</h1>
+        <p>Manage and monitor the wireless network for the school.</p>
+    </header>
+
+    <div class="container">
+        <!-- Section for Available Networks -->
+        <section class="section" id="networks">
+            <h2>Available Networks</h2>
+            <ul id="network-list">
+                <!-- Network list will be dynamically generated here -->
+            </ul>
+        </section>
+
+        <!-- Section for Wi-Fi Settings -->
+        <section class="section" id="wifi-settings">
+            <h2>Wi-Fi Settings</h2>
+            <form id="wifi-form">
+                <label for="ssid">Network Name (SSID):</label>
+                <input type="text" id="ssid" placeholder="Enter network name" required>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" placeholder="Enter password" required>
+
+                <button type="submit">Save Settings</button>
+            </form>
+        </section>
+
+        <!-- Section for Network Devices -->
+        <section class="section" id="devices">
+            <h2>Connected Devices</h2>
+            <ul id="device-list">
+                <!-- Device list will be dynamically generated here -->
+            </ul>
+        </section>
+
+        <!-- Section for Network Status -->
+        <section class="section" id="status">
+            <h2>Network Status</h2>
+            <p id="network-status">Network is currently inactive.</p>
+            <button id="toggle-status">Activate Network</button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
